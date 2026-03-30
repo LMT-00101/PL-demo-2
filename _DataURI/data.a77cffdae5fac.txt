@@ -1,0 +1,1 @@
+chrome-extension://amkbmndfnliijdhojkpoglbnaaahippg/default_config.content.json

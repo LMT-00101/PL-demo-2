@@ -1,0 +1,1 @@
+chrome-extension://pamnlaoeobcmhkliljfaofekeddpmfoh/content-scripts/guide.js
